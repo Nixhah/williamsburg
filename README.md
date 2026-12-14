@@ -6,7 +6,9 @@ The graph now includes a delivered-energy calculator. Its results are illustrati
 
 ## View the graph
 
-Download or clone this repository and open [graph.html](graph.html) in a browser. The interactive graph and calculator are self-contained; calculations require no server or internet connection. GitHub's file viewer displays the HTML source, so open the downloaded file to use it. For a static preview, open [graph.svg](graph.svg).
+**[Open the interactive graph and energy calculator](https://nixhah.github.io/williamsburg/)** directly in your browser. No download is needed.
+
+For offline use, download or clone this repository and open [graph.html](graph.html) in a browser. The graph and calculator are self-contained. For a static preview, open [graph.svg](graph.svg).
 
 Choose two facilities, click two regional map points, or edit their coordinates. Adjust cₑ, sending voltage, real power, power factor and duration. The calculator shows physical distance, predicted resistance, current, losses, received power, received energy and percentage delivered. Optional map layers show all pair connections and archived network context.
 
