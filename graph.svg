@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1130 1020" role="img" aria-labelledby="mapTitle mapDesc">
-<title id="mapTitle">Williamsburg regional electricity screening graph</title>
-<desc id="mapDesc">Mapped transmission endpoints and voltage-separated lines, with dashed assumed customer connections. Numbers identify inventory sites. This is a geographic graph without a street or water basemap.</desc>
+<title id="mapTitle">Williamsburg theorem comparison graph</title>
+<desc id="mapDesc">Numbered inventory sites with a selected pair and its east/north taxicab separation. Optional archived transmission context. This is a geographic comparison, not a verified wiring graph.</desc>
 <defs><clipPath id="plot"><rect x="65" y="100" width="1000" height="820"/></clipPath></defs>
 <rect width="1130" height="1020" fill="#f7f8fa"/>
 <style>text{font-family:Arial,sans-serif}.site{cursor:pointer}.site:hover circle{stroke:#111;stroke-width:3}.buslabel{font-size:11px;paint-order:stroke;stroke:#f7f8fa;stroke-width:4px;stroke-linejoin:round}.site.selected circle{stroke:#e44b32;stroke-width:4}.hide-assumptions .assumed{display:none}</style>
 <text x="65" y="37" font-size="26" fill="#17283b" font-weight="bold">Williamsburg regional energy graph</text>
-<text x="65" y="64" font-size="15" fill="#4e5d6c">Public-data screening model · 14 December 2026 · electrical weights are assumptions</text>
+<text x="65" y="64" font-size="15" fill="#4e5d6c">48 sites · 1,128 pair predictions · orange elbow: selected taxicab separation</text>
 <g clip-path="url(#plot)">
 <path d="M104.79,920.10 L106.74,100.10" stroke="#e1e6ed" fill="none"/>
 <text x="104.8" y="910.0" font-size="11" fill="#64748b">-76.90°</text>
@@ -30,6 +30,7 @@
 <path d="M67.03,137.27 L1037.77,137.27" stroke="#e1e6ed" fill="none"/>
 <text x="70.0" y="133.3" font-size="11" fill="#64748b">37.45°</text>
 <polygon points="104.9,882.8 106.6,137.4 998.2,137.4 999.9,882.8" fill="none" stroke="#8795a5" stroke-dasharray="7 5"/>
+<g class="network-context">
 <polyline class="assumed" points="484.05,584.37 491.75,520.93" stroke="#a9adb6" stroke-width="1.2" stroke-dasharray="4 5" fill="none"><title>spur_wm: 3.71 km, x=0.124699 p.u. — hypothetical spur; length from developed-area formula</title></polyline>
 <polyline class="assumed" points="505.37,562.29 491.75,520.93" stroke="#a9adb6" stroke-width="1.2" stroke-dasharray="4 5" fill="none"><title>spur_colonial: 2.53 km, x=0.084975 p.u. — hypothetical spur; length from developed-area formula</title></polyline>
 <polyline class="assumed" points="595.72,665.32 639.93,675.39" stroke="#a9adb6" stroke-width="1.2" stroke-dasharray="4 5" fill="none"><title>spur_brewery: 2.63 km, x=0.088479 p.u. — hypothetical spur; length from developed-area formula</title></polyline>
@@ -160,6 +161,7 @@
 <rect x="291.8" y="350.3" width="6" height="6" fill="#17283b"><title>TOANO</title></rect>
 <text class="buslabel" x="301.8" y="348.3" fill="#17283b">Toano</text>
 <rect x="249.1" y="352.4" width="6" height="6" fill="#17283b"><title>UNKNOWN114846</title></rect>
+</g><g id="all-pairs"></g>
 <g class="site" data-site="wm"><title>1. William &amp; Mary main campus — screening_existing_site</title><circle cx="484.05" cy="584.37" r="5.5" fill="#2870b2" stroke="white" stroke-width="1.3"/><text x="494.05" y="574.37" font-size="12" fill="#2870b2" style="paint-order:stroke;stroke:#f7f8fa;stroke-width:3px">1</text></g>
 <g class="site" data-site="colonial"><title>2. Colonial Williamsburg historic area and hotels — screening_existing_site</title><circle cx="505.37" cy="562.29" r="5.5" fill="#2870b2" stroke="white" stroke-width="1.3"/><text x="515.37" y="577.29" font-size="12" fill="#2870b2" style="paint-order:stroke;stroke:#f7f8fa;stroke-width:3px">2</text></g>
 <g class="site" data-site="brewery"><title>3. Anheuser-Busch Williamsburg Brewery — screening_existing_site</title><circle cx="595.72" cy="665.32" r="5.5" fill="#2870b2" stroke="white" stroke-width="1.3"/><text x="605.72" y="655.32" font-size="12" fill="#2870b2" style="paint-order:stroke;stroke:#f7f8fa;stroke-width:3px">3</text></g>
@@ -181,6 +183,7 @@
 <g class="site" data-site="landing"><title>19. Williamsburg Landing — screening_existing_site</title><circle cx="465.11" cy="647.12" r="5.5" fill="#2870b2" stroke="white" stroke-width="1.3"/><text x="475.11" y="637.12" font-size="12" fill="#2870b2" style="paint-order:stroke;stroke:#f7f8fa;stroke-width:3px">19</text></g>
 <g class="site" data-site="patriots"><title>20. Patriots Colony at Williamsburg — screening_existing_site</title><circle cx="287.27" cy="620.44" r="5.5" fill="#2870b2" stroke="white" stroke-width="1.3"/><text x="297.27" y="635.44" font-size="12" fill="#2870b2" style="paint-order:stroke;stroke:#f7f8fa;stroke-width:3px">20</text></g>
 <g class="site" data-site="hrsd_williamsburg"><title>21. HRSD Williamsburg Treatment Plant — screening_existing_site</title><circle cx="630.01" cy="721.08" r="5.5" fill="#2870b2" stroke="white" stroke-width="1.3"/><text x="640.01" y="711.08" font-size="12" fill="#2870b2" style="paint-order:stroke;stroke:#f7f8fa;stroke-width:3px">21</text></g>
+<g class="site" data-site="hrsd_york"><title>22. HRSD York River Treatment Plant — screening_existing_site</title><circle cx="1008.31" cy="753.88" r="5.5" fill="#959da7" stroke="white" stroke-width="1.3"/><text x="1018.31" y="768.88" font-size="12" fill="#959da7" style="paint-order:stroke;stroke:#f7f8fa;stroke-width:3px">22</text></g>
 <g class="site" data-site="fiveforks"><title>23. JCSA Five Forks Water Treatment Facility — screening_existing_site</title><circle cx="365.43" cy="639.02" r="5.5" fill="#2870b2" stroke="white" stroke-width="1.3"/><text x="375.43" y="629.02" font-size="12" fill="#2870b2" style="paint-order:stroke;stroke:#f7f8fa;stroke-width:3px">23</text></g>
 <g class="site" data-site="waller_water"><title>24. Williamsburg Waller Mill Water Treatment Plant — screening_existing_site</title><circle cx="493.25" cy="506.40" r="5.5" fill="#2870b2" stroke="white" stroke-width="1.3"/><text x="503.25" y="521.40" font-size="12" fill="#2870b2" style="paint-order:stroke;stroke:#f7f8fa;stroke-width:3px">24</text></g>
 <g class="site" data-site="camp_peary"><title>25. Camp Peary — screening_existing_site</title><circle cx="581.37" cy="431.09" r="5.5" fill="#2870b2" stroke="white" stroke-width="1.3"/><text x="591.37" y="421.09" font-size="12" fill="#2870b2" style="paint-order:stroke;stroke:#f7f8fa;stroke-width:3px">25</text></g>
@@ -207,10 +210,11 @@
 <g class="site" data-site="eia_65321"><title>46. Rochambeau Solar — operating_eia_2025</title><circle cx="383.78" cy="386.32" r="5.5" fill="#07846b" stroke="white" stroke-width="1.3"/><text x="393.78" y="401.32" font-size="12" fill="#07846b" style="paint-order:stroke;stroke:#f7f8fa;stroke-width:3px">46</text></g>
 <g class="site" data-site="eia_68775"><title>47. Winterberry Solar — operating_eia_2025</title><circle cx="840.01" cy="361.32" r="5.5" fill="#07846b" stroke="white" stroke-width="1.3"/><text x="850.01" y="351.32" font-size="12" fill="#07846b" style="paint-order:stroke;stroke:#f7f8fa;stroke-width:3px">47</text></g>
 <g class="site" data-site="eia_70007"><title>48. Richmond Road Solar LLC — proposed_eia_2025</title><circle cx="263.90" cy="262.52" r="5.5" fill="#959da7" stroke="white" stroke-width="1.3"/><text x="273.90" y="277.52" font-size="12" fill="#959da7" style="paint-order:stroke;stroke:#f7f8fa;stroke-width:3px">48</text></g>
-</g>
+<g id="selection-overlay"><path d="M505.47,843.35 H484.05 V584.37" fill="none" stroke="#db6833" stroke-width="3.5" stroke-dasharray="8 4"/></g></g>
+<g class="network-context">
 <line x1="65" x2="95" y1="951" y2="951" stroke="#3d7799" stroke-width="3" /><text x="103" y="956" font-size="13" fill="#263849">115 kV mapped</text>
 <line x1="315" x2="345" y1="951" y2="951" stroke="#735da8" stroke-width="3" /><text x="353" y="956" font-size="13" fill="#263849">230 kV mapped</text>
 <line x1="565" x2="595" y1="951" y2="951" stroke="#cf6b31" stroke-width="3" /><text x="603" y="956" font-size="13" fill="#263849">500 kV mapped</text>
 <line x1="815" x2="845" y1="951" y2="951" stroke="#a9adb6" stroke-width="3" stroke-dasharray="4 5"/><text x="853" y="956" font-size="13" fill="#263849">Assumed connection</text>
-<text x="65" y="987" font-size="12" fill="#526274">Blue: load · Green: operating producer · Gray: context site · Squares: substation sites · Numbers: inventory index</text>
+</g><text x="65" y="987" font-size="12" fill="#526274">Blue: load · Green: operating producer · Gray: context site · Numbers: inventory index · Pair edges are not wires</text>
 </svg>

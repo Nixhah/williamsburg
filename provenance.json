@@ -12,6 +12,10 @@
     {
       "path": "data/williamsburg/eia860_extract.json",
       "sha256": "18a333d9d789043eeca7be7a477971dc473b0b8966a025b7995d78dd951d5387"
+    },
+    {
+      "path": "data/williamsburg/theorem_settings.json",
+      "sha256": "384fca6b3c2f6e2588a6cc1da41ea1c46813f34c576ea10d5b0e11f3414d517d"
     }
   ],
   "transmission_original_sha256": "e00743b99d3ebaf2f547fc99f8931d759dd5217c455e83fa726170be1b5d6ddc",

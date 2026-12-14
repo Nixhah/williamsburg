@@ -15,5 +15,6 @@
     "Rayleigh monotonicity under added parallel features",
     "sensitivity monotonicity",
     "triangle inequality across all operating-site triples"
-  ]
+  ],
+  "scope": "Numerical consistency of the earlier assumed reactance graph; not independent validation of the geographic theorem."
 }

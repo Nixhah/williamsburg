@@ -1,0 +1,9 @@
+{
+  "ce_ohm_per_ft": 0.00012192,
+  "ce_basis": "User-approved editable example, equivalent to 0.4 ohm/km; not a measured local resistance and not the earlier reactance parameter.",
+  "sending_voltage_kv": 230.0,
+  "sending_power_mw": 100.0,
+  "sending_power_factor": 1.0,
+  "duration_hours": 1.0,
+  "operating_input_basis": "Illustrative user-adjustable transfer, not a facility dispatch or customer demand measurement."
+}

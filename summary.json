@@ -1,13 +1,30 @@
 {
   "model_date": "2026-12-14",
-  "model_status": "public-data screening model; not a validated operating grid",
+  "model_status": "coordinate-based theorem predictions; not empirically validated",
   "bbox_wsen": [
     -76.9,
     37.15,
     -76.45,
     37.45
   ],
-  "formula": "R_ij=(e_i-e_j)^T L^+ (e_i-e_j); L=A diag(1/x_e) A^T",
+  "formula": "R=[ln(1.107*d_ft/300)+1.44]/[pi*(1/300)]*ce_ohm_per_ft",
+  "theorem_settings": {
+    "ce_ohm_per_ft": 0.00012192,
+    "ce_basis": "User-approved editable example, equivalent to 0.4 ohm/km; not a measured local resistance and not the earlier reactance parameter.",
+    "sending_voltage_kv": 230.0,
+    "sending_power_mw": 100.0,
+    "sending_power_factor": 1.0,
+    "duration_hours": 1.0,
+    "operating_input_basis": "Illustrative user-adjustable transfer, not a facility dispatch or customer demand measurement."
+  },
+  "theorem_units": {
+    "d": "feet",
+    "ce": "ohm/foot",
+    "R": "ohm",
+    "logarithm": "natural"
+  },
+  "theorem_validation_status": "No independent Williamsburg resistance observations; applying the formula is not validation.",
+  "legacy_reference_formula": "R_ij=(e_i-e_j)^T L^+ (e_i-e_j); L=A diag(1/x_e) A^T",
   "length_formula": "Lhat=(tau/q)d*g; q=d/rho; tau=1.3 and g=1 for hypothetical spurs",
   "x_formula": "x_pu=c_ohm_per_km*length_km*Sbase_MVA/voltage_kV^2",
   "parameters": {
@@ -25,6 +42,7 @@
     "operating_producer_sites": 7,
     "inventory_pairs": 1128,
     "pairs_with_reference_electrical_distance": 903,
+    "pairs_with_theorem_electrical_distance": 1128,
     "raw_features": 67,
     "usable_mapped_features": 58,
     "excluded_features": 9,
@@ -275,10 +293,12 @@
   "transmission_input_sha256": "e00743b99d3ebaf2f547fc99f8931d759dd5217c455e83fa726170be1b5d6ddc",
   "sensitivity_scope": "Alternative assumptions, not confidence intervals. Connection sensitivity scales all hypothetical spurs and transformers together.",
   "limits": [
+    "Theorem predictions in ohms are distinct from the earlier reactance scenarios in per unit; the latter are not used for heating losses.",
+    "The delivery calculator is a steady balanced three-phase resistive equivalent, with theorem R treated as resistance per phase.",
     "No verified end-user service connections, local reactances, transformer models, line ratings or hourly demand.",
     "Inventory is a broad screening list, not a complete metered census. Residential, small-business and distributed generation remain unallocated.",
     "Archived GIS topology and feature multiplicity are not verified circuits; no operating-flow prediction is made.",
     "Wider external network is incomplete. Whole intersecting line geometries are retained; no fictitious external slack connections.",
-    "Electrical distances across disconnected components are null, never computed from a disconnected pseudoinverse."
+    "Earlier Laplacian distances across disconnected components are null; geographic theorem predictions do not establish connectivity."
   ]
 }
