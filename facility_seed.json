@@ -1,0 +1,333 @@
+[
+  {
+    "id": "wm",
+    "name": "William & Mary main campus",
+    "sector": "education",
+    "query": "William and Mary, Williamsburg, Virginia",
+    "source": "https://www.wm.edu/offices/facilities/departments/operations/utilities/",
+    "details": "University campus with three central heating/cooling plants; campus demand is not a single building. Off-site solar procurement does not establish a dedicated electrical line."
+  },
+  {
+    "id": "colonial",
+    "name": "Colonial Williamsburg historic area and hotels",
+    "sector": "tourism",
+    "query": "101 Visitor Center Drive, Williamsburg, VA 23185",
+    "source": "https://www.colonialwilliamsburg.org/",
+    "details": "Aggregated museum, hospitality, food service and visitor facilities; representative point at visitor center. Includes Williamsburg Inn and Lodge to avoid double counting."
+  },
+  {
+    "id": "brewery",
+    "name": "Anheuser-Busch Williamsburg Brewery",
+    "sector": "industry",
+    "query": "7801 Pocahontas Trail, Williamsburg, VA 23185",
+    "source": "https://www.beveragemarketing.com/shop/assets/PDFs/Database2025PDF.pdf",
+    "details": "Large brewery: process refrigeration, motors, packaging and thermal energy. The published 2025 directory lists 9\u201310 million barrels/year production capacity; this is not electricity demand."
+  },
+  {
+    "id": "oi",
+    "name": "O-I Glass / Owens-Brockway Toano plant",
+    "sector": "industry",
+    "query": "150 Industrial Blvd, Toano, VA 23168",
+    "source": "https://www.sec.gov/Archives/edgar/data/812074/000110465926014319/oi-20251231x10k.htm",
+    "details": "Glass-container manufacturing. Glass melting includes thermal fuel use; do not convert total process energy directly to electric load."
+  },
+  {
+    "id": "ball",
+    "name": "Ball Metal Beverage Container plant",
+    "sector": "industry",
+    "query": "8935 Pocahontas Trail, Williamsburg, VA 23185",
+    "source": "https://www.deq.virginia.gov/Home/Components/Calendar/Event/5151/59",
+    "details": "Aluminum beverage-can manufacturing; motors, compressed air, coating and drying. DEQ identifies operating facility in 2026 permit-renewal notice."
+  },
+  {
+    "id": "walmart_dc",
+    "name": "Walmart / Sam's Club import distribution complex",
+    "sector": "logistics",
+    "query": "Walmart Distribution Center, 9305 Pocahontas Trail, Williamsburg, Virginia",
+    "source": "https://documents.jamescitycountyva.gov/Minutes/BOS/2025/07222025BOSBM.pdf",
+    "details": "County reports approximately 3 million square feet for the combined distribution complex; modeled once as a campus."
+  },
+  {
+    "id": "greystone",
+    "name": "Greystone of Lincoln manufacturing",
+    "sector": "industry",
+    "query": "7992 Richmond Road, Toano, VA 23168",
+    "source": "https://www.jamescitycountyva.gov/DocumentCenter/View/25668/Attachment-25-Presentation_Economic-Development-PDF",
+    "details": "Manufacturing employer included in county industrial screening; electric consumption and operating profile unavailable."
+  },
+  {
+    "id": "coresix",
+    "name": "Coresix Precision Glass",
+    "sector": "industry",
+    "query": "Coresix Precision Glass, Williamsburg, Virginia",
+    "source": "https://documents.jamescitycountyva.gov/Minutes/BOS/2025/07222025BOSBM.pdf",
+    "details": "Precision glass processing; county identifies facility as a significant local industrial business."
+  },
+  {
+    "id": "busch",
+    "name": "Busch Gardens Williamsburg",
+    "sector": "tourism",
+    "query": "Busch Gardens Williamsburg, Virginia",
+    "source": "https://buschgardens.com/williamsburg/",
+    "details": "Theme park: ride drives, cooling, pumping, food service and lighting; seasonal and daily load variation expected, not measured here.",
+    "latitude_override": 37.2337,
+    "longitude_override": -76.6441,
+    "coordinate_source": "https://en.wikipedia.org/wiki/Busch_Gardens_Williamsburg",
+    "coordinate_note": "Public park coordinate; geocoder POI misplaced northwest of park and rejected."
+  },
+  {
+    "id": "watercountry",
+    "name": "Water Country USA",
+    "sector": "tourism",
+    "query": "Water Country USA, Williamsburg, Virginia",
+    "source": "https://watercountryusa.com/",
+    "details": "Water park; pumping and water treatment with strongly seasonal operation."
+  },
+  {
+    "id": "kingsmill",
+    "name": "Kingsmill Resort",
+    "sector": "tourism",
+    "query": "Kingsmill Resort, Williamsburg, Virginia",
+    "source": "https://www.kingsmill.com/",
+    "details": "Resort buildings, pools, kitchens and golf-support facilities; surrounding residential demand is not counted as resort load."
+  },
+  {
+    "id": "greatwolf",
+    "name": "Great Wolf Lodge Williamsburg",
+    "sector": "tourism",
+    "query": "Great Wolf Lodge, Williamsburg, Virginia",
+    "source": "https://www.greatwolf.com/williamsburg",
+    "details": "Hotel and indoor water park; HVAC, water heating and pumping."
+  },
+  {
+    "id": "powhatan",
+    "name": "Hilton Vacation Club The Historic Powhatan",
+    "sector": "tourism",
+    "query": "The Historic Powhatan Resort, Williamsburg, Virginia",
+    "source": "https://www.jamescitycountyva.gov/3163/Major-Employers",
+    "details": "Large lodging campus included in regional hospitality screening; no metered load obtained."
+  },
+  {
+    "id": "greensprings",
+    "name": "Hilton Vacation Club Greensprings",
+    "sector": "tourism",
+    "query": "Greensprings Vacation Resort, Williamsburg, Virginia",
+    "source": "https://www.jamescitycountyva.gov/3163/Major-Employers",
+    "details": "Large lodging campus; no metered load obtained."
+  },
+  {
+    "id": "sentara",
+    "name": "Sentara Williamsburg Regional Medical Center",
+    "sector": "healthcare",
+    "query": "100 Sentara Circle, Williamsburg, VA 23188",
+    "source": "https://www.riversideonline.com/-/media/about/community/comm-health-needs-assessments-docs/rhealth_chna-rrmc_fa.pdf",
+    "details": "Acute-care hospital campus; round-the-clock clinical, ventilation, cooling and diagnostic loads. Backup generation not assumed to export."
+  },
+  {
+    "id": "riverside",
+    "name": "Riverside Doctors' Hospital Williamsburg",
+    "sector": "healthcare",
+    "query": "1500 Commonwealth Avenue, Williamsburg, VA 23185",
+    "source": "https://www.riversideonline.com/-/media/about/community/comm-health-needs-assessments-docs/rhealth_chna-rrmc_fa.pdf",
+    "details": "Acute-care hospital campus; backup generators are not counted as merchant generation."
+  },
+  {
+    "id": "eastern_state",
+    "name": "Eastern State Hospital",
+    "sector": "healthcare",
+    "query": "4601 Ironbound Road, Williamsburg, VA 23188",
+    "source": "https://www.riversideonline.com/-/media/about/community/comm-health-needs-assessments-docs/rhealth_chna-rrmc_fa.pdf",
+    "details": "State psychiatric hospital campus; continuous clinical and building-services demand."
+  },
+  {
+    "id": "pavilion",
+    "name": "The Pavilion at Williamsburg Place",
+    "sector": "healthcare",
+    "query": "5483 Mooretown Road, Williamsburg, VA 23188",
+    "source": "https://npimark.com/hospitals/va/williamsburg",
+    "details": "Inpatient behavioral-health facility; campus electricity and emergency generator data not obtained."
+  },
+  {
+    "id": "landing",
+    "name": "Williamsburg Landing",
+    "sector": "healthcare",
+    "query": "5700 Williamsburg Landing Drive, Williamsburg, VA 23185",
+    "source": "https://virginiaworks.gov/wp-content/uploads/2026/04/James-City-County.pdf",
+    "details": "Continuing-care residential campus; institutional and residential demand overlap, modeled once."
+  },
+  {
+    "id": "patriots",
+    "name": "Patriots Colony at Williamsburg",
+    "sector": "healthcare",
+    "query": "Patriots Colony at Williamsburg, Virginia",
+    "source": "https://www.riversideonline.com/lifelong-health/retirement-communities/patriots-colony",
+    "details": "Continuing-care retirement campus; metered demand unavailable."
+  },
+  {
+    "id": "hrsd_williamsburg",
+    "name": "HRSD Williamsburg Treatment Plant",
+    "sector": "water",
+    "query": "300 Ron Springs Drive, Williamsburg, VA 23185",
+    "source": "https://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/01_Introduction.pdf",
+    "details": "Wastewater aeration, pumping and solids processing; HRSD lists 22.5 MGD design flow. Flow capacity is not electric MW."
+  },
+  {
+    "id": "hrsd_york",
+    "name": "HRSD York River Treatment Plant",
+    "sector": "water",
+    "query": "HRSD York River Treatment Plant, Seaford, Virginia",
+    "source": "https://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/01_Introduction.pdf",
+    "details": "Wastewater treatment; HRSD lists 15 MGD design flow."
+  },
+  {
+    "id": "fiveforks",
+    "name": "JCSA Five Forks Water Treatment Facility",
+    "sector": "water",
+    "query": "4321 John Tyler Highway, Williamsburg, VA 23185",
+    "source": "https://www.deq.virginia.gov/Home/Components/Calendar/Event/1547/562",
+    "details": "Public water-treatment facility and pumping; permit identifies address. Electrical demand unavailable."
+  },
+  {
+    "id": "waller_water",
+    "name": "Williamsburg Waller Mill Water Treatment Plant",
+    "sector": "water",
+    "query": "618 Waller Mill Road, Williamsburg, VA 23185",
+    "source": "https://williamsburgva.gov/1125/Water-Treatment-Plant",
+    "details": "City-owned Class 1 water plant, continuously staffed; rated water production 6.15 MGD. Address geocoder returned two point candidates about 0.6 km apart; first retained provisionally, so distances have site-location uncertainty."
+  },
+  {
+    "id": "camp_peary",
+    "name": "Camp Peary",
+    "sector": "military",
+    "query": "Camp Peary, Virginia",
+    "source": "https://en.wikipedia.org/wiki/Camp_Peary",
+    "details": "Regional installation represented by one public site point; no internal distribution or operating demand data."
+  },
+  {
+    "id": "cheatham",
+    "name": "Cheatham Annex",
+    "sector": "military",
+    "query": "Cheatham Annex, Williamsburg, Virginia",
+    "source": "https://installations.militaryonesource.mil/in-depth-overview/naval-weapons-station-yorktown",
+    "details": "Separate site within Naval Weapons Station Yorktown organization; only campus-level geography modeled."
+  },
+  {
+    "id": "nws",
+    "name": "Naval Weapons Station Yorktown main site",
+    "sector": "military",
+    "query": "Naval Weapons Station Yorktown, Virginia",
+    "source": "https://installations.militaryonesource.mil/in-depth-overview/naval-weapons-station-yorktown",
+    "details": "Main site excludes Cheatham Annex to avoid double counting; campus point is not a verified electric service entrance."
+  },
+  {
+    "id": "fort_eustis",
+    "name": "Fort Eustis",
+    "sector": "military",
+    "query": "Fort Eustis, Newport News, Virginia",
+    "source": "https://www.jble.af.mil/",
+    "details": "Installation represented by a public campus point; internal network, peak demand and service entrance unavailable."
+  },
+  {
+    "id": "warhill",
+    "name": "Warhill High School",
+    "sector": "education",
+    "query": "Warhill High School, Williamsburg, Virginia",
+    "source": "https://www.wjccschools.org/",
+    "details": "Major secondary-school campus; heating/cooling, kitchens and sports facilities. School district total is not added separately."
+  },
+  {
+    "id": "lafayette",
+    "name": "Lafayette High School",
+    "sector": "education",
+    "query": "Lafayette High School, Williamsburg, Virginia",
+    "source": "https://www.wjccschools.org/",
+    "details": "Major secondary-school campus; interval demand unavailable."
+  },
+  {
+    "id": "jamestown_high",
+    "name": "Jamestown High School",
+    "sector": "education",
+    "query": "Jamestown High School, Williamsburg, Virginia",
+    "source": "https://www.wjccschools.org/",
+    "details": "Major secondary-school campus; interval demand unavailable."
+  },
+  {
+    "id": "bruton",
+    "name": "Bruton High School",
+    "sector": "education",
+    "query": "Bruton High School, Williamsburg, Virginia",
+    "source": "https://www.yorkcountyschools.org/",
+    "details": "York County secondary-school campus within regional window."
+  },
+  {
+    "id": "vpcc",
+    "name": "Virginia Peninsula Community College Historic Triangle campus",
+    "sector": "education",
+    "query": "4601 Opportunity Way, Williamsburg, Virginia",
+    "source": "https://www.vpcc.edu/",
+    "details": "Teaching campus; only Historic Triangle site is included."
+  },
+  {
+    "id": "outlets",
+    "name": "Williamsburg Premium Outlets",
+    "sector": "commercial",
+    "query": "Williamsburg Premium Outlets, Williamsburg, Virginia",
+    "source": "https://www.premiumoutlets.com/outlet/williamsburg",
+    "details": "Retail campus aggregated across stores; HVAC and lighting, no measured coincident demand."
+  },
+  {
+    "id": "newtown",
+    "name": "New Town commercial district",
+    "sector": "commercial",
+    "query": "4801 Courthouse Street, Williamsburg, VA 23188",
+    "source": "https://www.newtownwilliamsburg.com/",
+    "details": "Mixed-use district represented by a retail-core point. Residential and individual business loads are not separately added."
+  },
+  {
+    "id": "pottery",
+    "name": "Williamsburg Pottery retail campus",
+    "sector": "commercial",
+    "query": "Williamsburg Pottery, Williamsburg, Virginia",
+    "source": "https://williamsburgpottery.com/",
+    "details": "Large retail campus in Lightfoot; load measurements unavailable."
+  },
+  {
+    "id": "vprj",
+    "name": "Virginia Peninsula Regional Jail",
+    "sector": "public_services",
+    "query": "9320 Merrimac Trail, Williamsburg, VA 23185",
+    "source": "https://www.vprj.net/",
+    "details": "Continuous public-service institutional load; no electric-demand data obtained."
+  },
+  {
+    "id": "racefield",
+    "name": "Racefield Solar",
+    "sector": "solar",
+    "role": "producer",
+    "status": "operating_operator_2026",
+    "query": "360 Racefield Drive, Toano, Virginia",
+    "capacity_mw": 3,
+    "source": "https://www.dominionenergy.com/about/delivering-energy/solar-energy-projects/virginia-solar-projects/",
+    "details": "Operator reports 3 MW and operation beginning September 2026; separate from Richmond Road Solar. Address point requires plant-centroid verification."
+  },
+  {
+    "id": "kongsberg",
+    "name": "Kongsberg Toano manufacturing project",
+    "sector": "industry",
+    "role": "planned_load",
+    "status": "construction_or_planned",
+    "query": "275 Old Stage Road, Toano, VA 23168",
+    "source": "https://www.kongsberg.com/about-us/usa/usa-news-archive/2026/groundbreaking-for-kongsbergs-missile-manufacturing-and-maintenance-facility-in-james-city-county-virginia/",
+    "details": "2026 groundbreaking; operating facility not established. Kept out of operating-load scenario."
+  },
+  {
+    "id": "jolly_solar",
+    "name": "Jolly Pond landfill solar proposal",
+    "sector": "solar",
+    "role": "planned_producer",
+    "status": "proposed",
+    "query": "1204 Jolly Pond Road, Williamsburg, VA 23188",
+    "source": "https://now.solar/2026/12/02/dominion-adds-third-solar-farm-in-james-city-county-williamsburg-yorktown-daily/",
+    "details": "Land-use agreement reported; no commercial-operation date or verified capacity. Excluded from operating graph. Representative point is the landfill/transfer-station address, not a surveyed solar footprint."
+  }
+]

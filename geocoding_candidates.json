@@ -1,0 +1,818 @@
+[
+  {
+    "id": "wm",
+    "candidates": [
+      {
+        "address": "William & Mary",
+        "score": 100,
+        "longitude": -76.7094203,
+        "latitude": 37.2703218,
+        "type": "POI",
+        "place_name": "William & Mary"
+      },
+      {
+        "address": "William & Mary",
+        "score": 100,
+        "longitude": -76.7142601,
+        "latitude": 37.2717395,
+        "type": "POI",
+        "place_name": "William & Mary"
+      },
+      {
+        "address": "William & Mary",
+        "score": 100,
+        "longitude": -76.708214,
+        "latitude": 37.269489,
+        "type": "POI",
+        "place_name": "William & Mary"
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=William+and+Mary%2C+Williamsburg%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "colonial",
+    "candidates": [
+      {
+        "address": "101 Visitor Center Dr, Williamsburg, Virginia, 23185",
+        "score": 100,
+        "longitude": -76.698685556976,
+        "latitude": 37.279208142906,
+        "type": "PointAddress",
+        "place_name": ""
+      },
+      {
+        "address": "101 Visitor Center Dr, Williamsburg, Virginia, 23185",
+        "score": 98.9,
+        "longitude": -76.698031478953,
+        "latitude": 37.279987386717,
+        "type": "StreetAddressExt",
+        "place_name": ""
+      },
+      {
+        "address": "101 Visitor Center Dr, Williamsburg, Virginia, 23185",
+        "score": 98.9,
+        "longitude": -76.697797119407,
+        "latitude": 37.279782044783,
+        "type": "StreetAddressExt",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=101+Visitor+Center+Drive%2C+Williamsburg%2C+VA+23185&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "brewery",
+    "candidates": [
+      {
+        "address": "7801 Pocahontas Trl, Williamsburg, Virginia, 23185",
+        "score": 100,
+        "longitude": -76.653193783319,
+        "latitude": 37.237747268396,
+        "type": "PointAddress",
+        "place_name": ""
+      },
+      {
+        "address": "7801 Pocahontas Trl, Williamsburg, Virginia, 23185",
+        "score": 98.9,
+        "longitude": -76.646590962549,
+        "latitude": 37.239146030416,
+        "type": "StreetAddressExt",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=7801+Pocahontas+Trail%2C+Williamsburg%2C+VA+23185&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "oi",
+    "candidates": [
+      {
+        "address": "150 Industrial Blvd, Toano, Virginia, 23168",
+        "score": 100,
+        "longitude": -76.799743481353,
+        "latitude": 37.385191944141,
+        "type": "PointAddress",
+        "place_name": ""
+      },
+      {
+        "address": "150 Industrial Blvd, Toano, Virginia, 23168",
+        "score": 98.9,
+        "longitude": -76.798243338931,
+        "latitude": 37.386474392831,
+        "type": "StreetAddressExt",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=150+Industrial+Blvd%2C+Toano%2C+VA+23168&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "ball",
+    "candidates": [
+      {
+        "address": "8935 Pocahontas Trl, Williamsburg, Virginia, 23185",
+        "score": 100,
+        "longitude": -76.612446921231,
+        "latitude": 37.207030275467,
+        "type": "PointAddress",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=8935+Pocahontas+Trail%2C+Williamsburg%2C+VA+23185&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "walmart_dc",
+    "candidates": [
+      {
+        "address": "9305 Pocahontas Trl, Williamsburg, Virginia, 23185",
+        "score": 96.09,
+        "longitude": -76.596214862818,
+        "latitude": 37.20111483112,
+        "type": "PointAddress",
+        "place_name": ""
+      },
+      {
+        "address": "Pocahontas Trl, Williamsburg, Virginia, 23185",
+        "score": 84.14,
+        "longitude": -76.68908308106,
+        "latitude": 37.271080085668,
+        "type": "StreetName",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Walmart+Distribution+Center%2C+9305+Pocahontas+Trail%2C+Williamsburg%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "greystone",
+    "candidates": [
+      {
+        "address": "7992 Richmond Rd, Toano, Virginia, 23168",
+        "score": 100,
+        "longitude": -76.804874295744,
+        "latitude": 37.383382165517,
+        "type": "PointAddress",
+        "place_name": ""
+      },
+      {
+        "address": "7992 Richmond Rd, Toano, Virginia, 23168",
+        "score": 98.9,
+        "longitude": -76.805257487545,
+        "latitude": 37.380973167487,
+        "type": "StreetAddressExt",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=7992+Richmond+Road%2C+Toano%2C+VA+23168&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "coresix",
+    "candidates": [
+      {
+        "address": "Coresix Precision Glass Inc.",
+        "score": 98.63,
+        "longitude": -76.617384,
+        "latitude": 37.202839,
+        "type": "POI",
+        "place_name": "Coresix Precision Glass Inc."
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Coresix+Precision+Glass%2C+Williamsburg%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "busch",
+    "candidates": [
+      {
+        "address": "Busch Gardens Williamsburg",
+        "score": 100,
+        "longitude": -76.661752,
+        "latitude": 37.249023,
+        "type": "POI",
+        "place_name": "Busch Gardens Williamsburg"
+      },
+      {
+        "address": "Busch Gardens.",
+        "score": 100,
+        "longitude": -76.6459996,
+        "latitude": 37.236449,
+        "type": "POI",
+        "place_name": "Busch Gardens."
+      },
+      {
+        "address": "Busch Gardens Williamsburg",
+        "score": 100,
+        "longitude": -76.644,
+        "latitude": 37.2337,
+        "type": "POI",
+        "place_name": "Busch Gardens Williamsburg"
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Busch+Gardens+Williamsburg%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "watercountry",
+    "candidates": [
+      {
+        "address": "Water Country USA",
+        "score": 100,
+        "longitude": -76.6370991,
+        "latitude": 37.2626808,
+        "type": "POI",
+        "place_name": "Water Country USA"
+      },
+      {
+        "address": "Water Country USA",
+        "score": 100,
+        "longitude": -76.6370746,
+        "latitude": 37.2626814,
+        "type": "POI",
+        "place_name": "Water Country USA"
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Water+Country+USA%2C+Williamsburg%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "kingsmill",
+    "candidates": [
+      {
+        "address": "Kingsmill Resort",
+        "score": 100,
+        "longitude": -76.66829,
+        "latitude": 37.22592,
+        "type": "POI",
+        "place_name": "Kingsmill Resort"
+      },
+      {
+        "address": "Kingsmill Resort",
+        "score": 100,
+        "longitude": -76.6671,
+        "latitude": 37.2251,
+        "type": "POI",
+        "place_name": "Kingsmill Resort"
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Kingsmill+Resort%2C+Williamsburg%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "greatwolf",
+    "candidates": [
+      {
+        "address": "Great Wolf Lodge - Williamsburg VA",
+        "score": 98.85,
+        "longitude": -76.7293726,
+        "latitude": 37.3484073,
+        "type": "POI",
+        "place_name": "Great Wolf Lodge - Williamsburg VA"
+      },
+      {
+        "address": "Great Wolf Resorts Great Wolf Lodge Williamsburg VA",
+        "score": 93.43,
+        "longitude": -76.7308536,
+        "latitude": 37.3487931,
+        "type": "POI",
+        "place_name": "Great Wolf Resorts Great Wolf Lodge Williamsburg VA"
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Great+Wolf+Lodge%2C+Williamsburg%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "powhatan",
+    "candidates": [
+      {
+        "address": "Hilton Grand Vacations Club The Historic Powhatan Williamsburg",
+        "score": 81.27,
+        "longitude": -76.7692,
+        "latitude": 37.263,
+        "type": "POI",
+        "place_name": "Hilton Grand Vacations Club The Historic Powhatan Williamsburg"
+      },
+      {
+        "address": "Williamsburg, Virginia",
+        "score": 77.78,
+        "longitude": -76.709017,
+        "latitude": 37.275563,
+        "type": "Locality",
+        "place_name": "Williamsburg"
+      },
+      {
+        "address": "City of Williamsburg, Virginia",
+        "score": 77.78,
+        "longitude": -76.707388423001,
+        "latitude": 37.26921019092,
+        "type": "Locality",
+        "place_name": "City of Williamsburg"
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=The+Historic+Powhatan+Resort%2C+Williamsburg%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "greensprings",
+    "candidates": [
+      {
+        "address": "Hilton Grand Vacations Club Greensprings Williamsburg",
+        "score": 82.74,
+        "longitude": -76.7965525,
+        "latitude": 37.2655835,
+        "type": "POI",
+        "place_name": "Hilton Grand Vacations Club Greensprings Williamsburg"
+      },
+      {
+        "address": "Williamsburg, Virginia",
+        "score": 77.39,
+        "longitude": -76.709017,
+        "latitude": 37.275563,
+        "type": "Locality",
+        "place_name": "Williamsburg"
+      },
+      {
+        "address": "City of Williamsburg, Virginia",
+        "score": 77.39,
+        "longitude": -76.707388423001,
+        "latitude": 37.26921019092,
+        "type": "Locality",
+        "place_name": "City of Williamsburg"
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Greensprings+Vacation+Resort%2C+Williamsburg%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "sentara",
+    "candidates": [
+      {
+        "address": "100 Sentara Cir, Williamsburg, Virginia, 23188",
+        "score": 100,
+        "longitude": -76.740884751426,
+        "latitude": 37.336492038954,
+        "type": "PointAddress",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=100+Sentara+Circle%2C+Williamsburg%2C+VA+23188&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "riverside",
+    "candidates": [
+      {
+        "address": "1500 Commonwealth Ave, Williamsburg, Virginia, 23185",
+        "score": 100,
+        "longitude": -76.668461084677,
+        "latitude": 37.250961883576,
+        "type": "PointAddress",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1500+Commonwealth+Avenue%2C+Williamsburg%2C+VA+23185&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "eastern_state",
+    "candidates": [
+      {
+        "address": "4601 Ironbound Rd, Williamsburg, Virginia, 23188",
+        "score": 100,
+        "longitude": -76.735989971429,
+        "latitude": 37.289820009512,
+        "type": "PointAddress",
+        "place_name": ""
+      },
+      {
+        "address": "4601 Ironbound Rd, Williamsburg, Virginia, 23188",
+        "score": 98.9,
+        "longitude": -76.734080729516,
+        "latitude": 37.287529757798,
+        "type": "StreetAddressExt",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=4601+Ironbound+Road%2C+Williamsburg%2C+VA+23188&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "pavilion",
+    "candidates": [
+      {
+        "address": "5483 Mooretown Rd, Williamsburg, Virginia, 23188",
+        "score": 100,
+        "longitude": -76.731921898542,
+        "latitude": 37.314816898347,
+        "type": "PointAddress",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=5483+Mooretown+Road%2C+Williamsburg%2C+VA+23188&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "landing",
+    "candidates": [
+      {
+        "address": "5700 Williamsburg Landing Dr, Williamsburg, Virginia, 23185",
+        "score": 100,
+        "longitude": -76.718943108208,
+        "latitude": 37.245067016801,
+        "type": "PointAddress",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=5700+Williamsburg+Landing+Drive%2C+Williamsburg%2C+VA+23185&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "patriots",
+    "candidates": [
+      {
+        "address": "Patriots Colony",
+        "score": 100,
+        "longitude": -76.808482,
+        "latitude": 37.255736,
+        "type": "POI",
+        "place_name": "Patriots Colony"
+      },
+      {
+        "address": "Patriots Colony Dr, Williamsburg, Virginia, 23188",
+        "score": 98.21,
+        "longitude": -76.806173574555,
+        "latitude": 37.256846105334,
+        "type": "StreetName",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Patriots+Colony+at+Williamsburg%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "hrsd_williamsburg",
+    "candidates": [
+      {
+        "address": "300 Ron Springs Dr, Williamsburg, Virginia, 23185",
+        "score": 100,
+        "longitude": -76.635948939545,
+        "latitude": 37.215301118426,
+        "type": "PointAddress",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=300+Ron+Springs+Drive%2C+Williamsburg%2C+VA+23185&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "hrsd_york",
+    "candidates": [
+      {
+        "address": "HRSD York River Treatment Plant",
+        "score": 100,
+        "longitude": -76.445627,
+        "latitude": 37.201885,
+        "type": "POI",
+        "place_name": "HRSD York River Treatment Plant"
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=HRSD+York+River+Treatment+Plant%2C+Seaford%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "fiveforks",
+    "candidates": [
+      {
+        "address": "4321 John Tyler Hwy, Williamsburg, Virginia, 23185",
+        "score": 100,
+        "longitude": -76.76912204212,
+        "latitude": 37.248297108919,
+        "type": "PointAddress",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=4321+John+Tyler+Highway%2C+Williamsburg%2C+VA+23185&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "waller_water",
+    "candidates": [
+      {
+        "address": "618 Waller Mill Rd, Williamsburg, Virginia, 23185",
+        "score": 100,
+        "longitude": -76.704799652428,
+        "latitude": 37.301700686711,
+        "type": "PointAddress",
+        "place_name": ""
+      },
+      {
+        "address": "618 Waller Mill Rd, Williamsburg, Virginia, 23185",
+        "score": 100,
+        "longitude": -76.707167288618,
+        "latitude": 37.306965946828,
+        "type": "PointAddress",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=618+Waller+Mill+Road%2C+Williamsburg%2C+VA+23185&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "camp_peary",
+    "candidates": [
+      {
+        "address": "Camp Peary",
+        "score": 100,
+        "longitude": -76.6604,
+        "latitude": 37.33201,
+        "type": "POI",
+        "place_name": "Camp Peary"
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Camp+Peary%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "cheatham",
+    "candidates": [
+      {
+        "address": "Cheatham Annex: VA",
+        "score": 96.1,
+        "longitude": -76.6045,
+        "latitude": 37.2913,
+        "type": "POI",
+        "place_name": "Cheatham Annex: VA"
+      },
+      {
+        "address": "Cheatham Annex Campground",
+        "score": 87.27,
+        "longitude": -76.6161657,
+        "latitude": 37.2918611,
+        "type": "POI",
+        "place_name": "Cheatham Annex Campground"
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Cheatham+Annex%2C+Williamsburg%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "nws",
+    "candidates": [
+      {
+        "address": "Naval Weapons Station Yorktown",
+        "score": 100,
+        "longitude": -76.57983,
+        "latitude": 37.24179,
+        "type": "POI",
+        "place_name": "Naval Weapons Station Yorktown"
+      },
+      {
+        "address": "Naval Weapons Station Yorktown",
+        "score": 100,
+        "longitude": -76.5843,
+        "latitude": 37.214,
+        "type": "POI",
+        "place_name": "Naval Weapons Station Yorktown"
+      },
+      {
+        "address": "Naval Weapons Station Yorktown",
+        "score": 100,
+        "longitude": -76.549346,
+        "latitude": 37.2354224,
+        "type": "POI",
+        "place_name": "Naval Weapons Station Yorktown"
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Naval+Weapons+Station+Yorktown%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "fort_eustis",
+    "candidates": [
+      {
+        "address": "Fort Eustis",
+        "score": 100,
+        "longitude": -76.5732559,
+        "latitude": 37.1703815,
+        "type": "POI",
+        "place_name": "Fort Eustis"
+      },
+      {
+        "address": "Fort Eustis",
+        "score": 100,
+        "longitude": -76.5899,
+        "latitude": 37.1637,
+        "type": "POI",
+        "place_name": "Fort Eustis"
+      },
+      {
+        "address": "Fort Eustis, Newport News, Virginia",
+        "score": 100,
+        "longitude": -76.5781,
+        "latitude": 37.15204,
+        "type": "Locality",
+        "place_name": "Fort Eustis"
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Fort+Eustis%2C+Newport+News%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "warhill",
+    "candidates": [
+      {
+        "address": "Warhill High School",
+        "score": 100,
+        "longitude": -76.7594283,
+        "latitude": 37.3329726,
+        "type": "POI",
+        "place_name": "Warhill High School"
+      },
+      {
+        "address": "Warhill High School",
+        "score": 100,
+        "longitude": -76.7594283,
+        "latitude": 37.3329726,
+        "type": "POI",
+        "place_name": "Warhill High School"
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Warhill+High+School%2C+Williamsburg%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "lafayette",
+    "candidates": [
+      {
+        "address": "Lafayette High School",
+        "score": 100,
+        "longitude": -76.726486,
+        "latitude": 37.290398,
+        "type": "POI",
+        "place_name": "Lafayette High School"
+      },
+      {
+        "address": "Lafayette High School",
+        "score": 100,
+        "longitude": -76.7640808,
+        "latitude": 37.3153647,
+        "type": "POI",
+        "place_name": "Lafayette High School"
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Lafayette+High+School%2C+Williamsburg%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "jamestown_high",
+    "candidates": [
+      {
+        "address": "Jamestown High School",
+        "score": 100,
+        "longitude": -76.765812,
+        "latitude": 37.2525987,
+        "type": "POI",
+        "place_name": "Jamestown High School"
+      },
+      {
+        "address": "Jamestown High School",
+        "score": 100,
+        "longitude": -76.790007,
+        "latitude": 37.251089,
+        "type": "POI",
+        "place_name": "Jamestown High School"
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Jamestown+High+School%2C+Williamsburg%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "bruton",
+    "candidates": [
+      {
+        "address": "Bruton High School",
+        "score": 100,
+        "longitude": -76.6917025,
+        "latitude": 37.3103254,
+        "type": "POI",
+        "place_name": "Bruton High School"
+      },
+      {
+        "address": "Bruton High",
+        "score": 100,
+        "longitude": -76.6919,
+        "latitude": 37.311,
+        "type": "POI",
+        "place_name": "Bruton High"
+      },
+      {
+        "address": "Bruton High School",
+        "score": 100,
+        "longitude": -76.6905739,
+        "latitude": 37.3124074,
+        "type": "POI",
+        "place_name": "Bruton High School"
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Bruton+High+School%2C+Williamsburg%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "vpcc",
+    "candidates": [
+      {
+        "address": "4601 Opportunity Way, Williamsburg, Virginia, 23188",
+        "score": 100,
+        "longitude": -76.756088266501,
+        "latitude": 37.337221390259,
+        "type": "PointAddress",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=4601+Opportunity+Way%2C+Williamsburg%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "outlets",
+    "candidates": [
+      {
+        "address": "Williamsburg Premium Outlets",
+        "score": 100,
+        "longitude": -76.736661,
+        "latitude": 37.319434,
+        "type": "POI",
+        "place_name": "Williamsburg Premium Outlets"
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Williamsburg+Premium+Outlets%2C+Williamsburg%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "newtown",
+    "candidates": [
+      {
+        "address": "4801 Courthouse St, Williamsburg, Virginia, 23188",
+        "score": 100,
+        "longitude": -76.742084117952,
+        "latitude": 37.277413703165,
+        "type": "PointAddress",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=4801+Courthouse+Street%2C+Williamsburg%2C+VA+23188&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "pottery",
+    "candidates": [
+      {
+        "address": "Williamsburg Pottery Factory",
+        "score": 96.34,
+        "longitude": -76.761872,
+        "latitude": 37.352015,
+        "type": "POI",
+        "place_name": "Williamsburg Pottery Factory"
+      },
+      {
+        "address": "Williamsburg Pottery Campground",
+        "score": 95.31,
+        "longitude": -76.7450819,
+        "latitude": 37.3491009,
+        "type": "POI",
+        "place_name": "Williamsburg Pottery Campground"
+      },
+      {
+        "address": "Williamsburg i Virginia, Virginia",
+        "score": 87.73,
+        "longitude": -76.70746,
+        "latitude": 37.2707,
+        "type": "Locality",
+        "place_name": "Williamsburg i Virginia"
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Williamsburg+Pottery%2C+Williamsburg%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "vprj",
+    "candidates": [
+      {
+        "address": "9320 Merrimac Trl, Williamsburg, Virginia, 23185",
+        "score": 100,
+        "longitude": -76.603509214056,
+        "latitude": 37.216608569593,
+        "type": "PointAddress",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=9320+Merrimac+Trail%2C+Williamsburg%2C+VA+23185&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "racefield",
+    "candidates": [
+      {
+        "address": "360 Racefield Dr, Toano, Virginia, 23168",
+        "score": 100,
+        "longitude": -76.86905436072,
+        "latitude": 37.432428494763,
+        "type": "PointAddress",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=360+Racefield+Drive%2C+Toano%2C+Virginia&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "kongsberg",
+    "candidates": [
+      {
+        "address": "275 Old Stage Rd, Toano, Virginia, 23168",
+        "score": 100,
+        "longitude": -76.827383812902,
+        "latitude": 37.417574085955,
+        "type": "PointAddress",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=275+Old+Stage+Road%2C+Toano%2C+VA+23168&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  },
+  {
+    "id": "jolly_solar",
+    "candidates": [
+      {
+        "address": "1204 Jolly Pond Rd, Williamsburg, Virginia, 23188",
+        "score": 100,
+        "longitude": -76.820149392271,
+        "latitude": 37.325430273696,
+        "type": "PointAddress",
+        "place_name": ""
+      }
+    ],
+    "query_url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1204+Jolly+Pond+Road%2C+Williamsburg%2C+VA+23188&f=json&outFields=%2A&maxLocations=3&countryCode=USA&location=-76.70%2C37.30&searchExtent=-76.95%2C37.10%2C-76.40%2C37.50"
+  }
+]

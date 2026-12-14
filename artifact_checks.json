@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "browser": "Google Chrome headless",
+  "browser_checks": [
+    "pair selection shows expected physical distance",
+    "retired generator electrical distance remains unavailable",
+    "inventory search filters correctly",
+    "assumed connection toggle updates map"
+  ],
+  "offline_rebuild": "byte-identical core outputs from included cached inputs, with no original raw transmission file",
+  "artifact_checks": [
+    "1128 unique site pairs with geographic distances",
+    "all measured electrical fields blank",
+    "no invented demand values",
+    "retired and proposed sites excluded from operating reference",
+    "voltage-separated mapped edges",
+    "valid GraphML and SVG XML",
+    "JavaScript syntax valid",
+    "git diff --check passed"
+  ]
+}

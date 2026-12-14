@@ -1,0 +1,28 @@
+{
+  "model_date": "2026-12-14",
+  "inputs": [
+    {
+      "path": "data/williamsburg/facility_seed.json",
+      "sha256": "a2ea0e6c4d476f738a6c8e5782a69c155488f5b3ba00e66ab41bdb32c5fff50b"
+    },
+    {
+      "path": "data/williamsburg/geocoding_candidates.json",
+      "sha256": "897f8148c12028910eb5c66a8da5a3a2746e79fb413f1c0f05180cff0396d35b"
+    },
+    {
+      "path": "data/williamsburg/eia860_extract.json",
+      "sha256": "18a333d9d789043eeca7be7a477971dc473b0b8966a025b7995d78dd951d5387"
+    }
+  ],
+  "transmission_original_sha256": "e00743b99d3ebaf2f547fc99f8931d759dd5217c455e83fa726170be1b5d6ddc",
+  "eia_original": {
+    "url": "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip",
+    "retrieved": "2026-12-14",
+    "sha256": "2b27929d26cc1da9ad6a530da1cac6718cd8496098ee560c4d47cfffd96d08ba"
+  },
+  "coordinate_method": "Public address/POI geocoding reviewed for obvious mismatches; no electric service entrance survey.",
+  "failed_acquisitions": [
+    "OpenStreetMap Overpass query was rejected; no OSM extract is used."
+  ],
+  "source_lineage": "EIA plant and generator register; archived US transmission layer; public facility/agency sources in inventory; ArcGIS geocoding."
+}

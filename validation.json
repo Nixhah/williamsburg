@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "symmetry_max_abs_error": 2.220446049250313e-16,
+  "unit_transfer_kcl_max_abs_error": 2.3578806816946304e-13,
+  "unit_transfer_energy_max_abs_error": 1.2906342661267445e-14,
+  "checks": [
+    "unique IDs and endpoints",
+    "positive weights",
+    "symmetric distances",
+    "zero diagonal",
+    "effective distance bounded by shortest series opposition",
+    "common MVA base and voltage conversion",
+    "analytic series, parallel and square loop",
+    "unit-transfer Kirchhoff conservation and energy identity",
+    "Rayleigh monotonicity under added parallel features",
+    "sensitivity monotonicity",
+    "triangle inequality across all operating-site triples"
+  ]
+}
